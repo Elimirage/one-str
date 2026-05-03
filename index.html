@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Всё о яблоках</title>
+    <style>
+        :root {
+            --red: #e74c3c;
+            --green: #2ecc71;
+            --dark: #2c3e50;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            color: var(--dark);
+            background-color: #f9f9f9;
+        }
+        header {
+            background: var(--red);
+            color: white;
+            padding: 2rem text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .hero {
+            text-align: center;
+            padding: 3rem 0;
+        }
+        .apple-emoji {
+            font-size: 5rem;
+            display: block;
+            margin-bottom: 1rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--green);
+        }
+        h2 { color: var(--red); }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍎 Мир Яблок</h1>
+</header>
+
+<div class="container">
+    <section class="hero">
+        <span class="apple-emoji">🍎</span>
+        <h2>Самый популярный фрукт на планете</h2>
+        <p>Яблоки — это не только вкусно, но и невероятно полезно. Существует более 7500 сортов, выращиваемых по всему миру.</p>
+    </section>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Польза</h3>
+            <p>Богаты клетчаткой и витамином С. Помогают укреплять иммунитет и улучшают пищеварение.</p>
+        </div>
+        <div class="card">
+            <h3>История</h3>
+            <p>Родиной яблок считается Центральная Азия. Люди выращивают их уже тысячи лет.</p>
+        </div>
+        <div class="card">
+            <h3>Сорта</h3>
+            <p>От сладкого «Голден» до кислых «Гренни Смит» — каждый найдет вкус по душе.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>Создано специально для GitHub Pages • 2024</p>
+</footer>
+
+</body>
+</html>
